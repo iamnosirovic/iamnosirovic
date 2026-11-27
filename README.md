@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 About Me<br><br>I'm a cybersecurity enthusiast who learns by breaking and defending systems.<br>I'm building my skills step by step and documenting everything I learn here.<br><br>🔭 **Currently learning:** Linux and networking, log analysis, threat detection,<br>digital forensics, the MITRE ATT&CK framework<br><br>🛠️ **Tools I work with:** Python, Bash, Linux, Splunk, Wireshark, Volatility<br><br>🤖 **Also building:** Zeta, an Uzbek-language voice AI assistant that runs<br>as a Telegram bot<br><br>🎯 **Goal:** Grow across both offensive and defensive security and keep<br>building real projects along the way<br><br>📝 **What you'll find here:** study notes, lab write-ups, scripts and small<br>security projects
+## 👋 About Me<br><br>I'm a cybersecurity enthusiast who learns by breaking and defending systems.<br>I'm building my skills step by step and documenting everything I learn here.<br><br>🔭 **Currently learning:** Linux and networking, log analysis, threat detection,<br>digital forensics, the MITRE ATT&CK framework<br><br>🛠️ **Tools I work with:** Python, Bash, Linux, Splunk, Wireshark, Volatility<br><br>
 
 
 ## 🌐 Socials:
